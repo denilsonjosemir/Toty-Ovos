@@ -8,6 +8,7 @@ export const WHATSAPP_URL = "https://wa.me/244942761586";
 export const PHONE_DISPLAY = "+244 942 761 586";
 export const PHONE_TEL = "tel:+244942761586";
 export const PHONE = PHONE_DISPLAY;
+export const EMAIL = "geral@totyovos.co.ao";
 
 export type NavLink = { href: string; label: string };
 
