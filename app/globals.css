@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   TOTY OVOS — Design tokens
+   Brand primitives ported from the design system
+   (colors_and_type.css). Fonts are injected by next/font in
+   app/layout.tsx as --font-fraunces / --font-inter / --font-barlow.
+   ============================================================ */
+@layer base {
+  :root {
+    /* ── Brand primitives (reference directly via var() if needed) ── */
+    --color-yolk: #f5b83d;
+    --color-yolk-dark: #d99d20;
+    --color-yolk-light: #fbe6a9;
+
+    --color-cream: #faf6ec;
+    --color-cream-dark: #f0ead6;
+    --color-offwhite: #fffdf7;
+
+    --color-charcoal: #2a1f18;
+    --color-charcoal-70: rgba(42, 31, 24, 0.7);
+    --color-charcoal-40: rgba(42, 31, 24, 0.4);
+    --color-charcoal-15: rgba(42, 31, 24, 0.15);
+    --color-charcoal-08: rgba(42, 31, 24, 0.08);
+
+    --color-terra: #b8542a;
+    --color-terra-dark: #9b431f;
+    --color-terra-light: #f0d0bf;
+
+    --color-olive: #6b7a3f;
+    --color-olive-dark: #556130;
+    --color-olive-light: #d4dbba;
+
+    --color-error: #c73e1d;
+    --color-error-dark: #a02e12;
+    --color-error-light: #f5c8b8;
+
+    --color-warning-darker: #7a5808;
+
+    /* ── shadcn/ui semantic tokens (HSL, brand-mapped) ── */
+    --background: 43 53% 95%; /* cream */
+    --foreground: 23 27% 13%; /* charcoal */
+
+    --card: 0 0% 100%;
+    --card-foreground: 23 27% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 23 27% 13%;
+
+    --primary: 40 90% 60%; /* yolk */
+    --primary-foreground: 23 27% 13%; /* charcoal */
+
+    --secondary: 18 63% 44%; /* terra */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 43 30% 90%;
+    --muted-foreground: 23 15% 40%;
+
+    --accent: 75 32% 36%; /* olive */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 11 75% 45%; /* danger */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 33 25% 84%;
+    --input: 23 18% 40%;
+    --ring: 40 90% 60%; /* yolk — focus ring */
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(33 25% 84%);
+  }
+  body {
+    background-color: #faf6ec;
+    color: #2a1f18;
+    font-family: var(--font-inter), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-normal tracking-snug text-charcoal;
+    line-height: 1.15;
+  }
+
+  /* Accessible focus ring — uses brand yolk, never removed */
+  :focus-visible {
+    outline: 2px solid var(--color-yolk);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+/* ============================================================
+   Semantic type helpers (optional convenience classes)
+   ============================================================ */
+@layer components {
+  .t-eyebrow {
+    @apply font-body text-xs font-extrabold uppercase tracking-wider text-terra;
+  }
+  .t-eyebrow-light {
+    @apply font-body text-xs font-extrabold uppercase tracking-wider text-cream/70;
+  }
+  .u-container {
+    @apply mx-auto w-full max-w-site px-5 md:px-8 lg:px-12;
+  }
+  .u-card {
+    @apply rounded-md bg-card shadow-card transition-all duration-base ease-brand;
+  }
+  .u-card-hover:hover {
+    @apply -translate-y-0.5 shadow-card-hover;
+  }
+}

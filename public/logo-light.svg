@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 100" fill="none">
+  <defs>
+    
+  </defs>
+  <g transform="translate(10, 10)">
+    <circle cx="40" cy="40" r="38" stroke="#FAF6EC" stroke-width="2" fill="none"></circle>
+    <circle cx="40" cy="40" r="32" stroke="#FAF6EC" stroke-width="0.8" fill="none"></circle>
+    <path d="M 40 18 C 32 18 27 27 27 40 C 27 52 32 58 40 58 C 48 58 53 52 53 40 C 53 27 48 18 40 18 Z" fill="#FAF6EC"></path>
+    <text class="seal-t" x="40" y="48">T</text>
+  </g>
+  <text class="name" x="116" y="63">TOTY OVOS</text>
+  <text class="tag" x="116" y="84">DISTRIBUIDORA · ANGOLA</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 100" fill="none">
+  <defs>
+    
+  </defs>
+  
+  <path d="M 40 4 C 21 4 10 28 10 56 C 10 82 23 96 40 96 C 57 96 70 82 70 56 C 70 28 59 4 40 4 Z" fill="#2A1F18"></path>
+  
+  <line x1="27" y1="22" x2="53" y2="22" stroke="#F5B83D" stroke-width="1.4" stroke-linecap="round"></line>
+  <circle cx="40" cy="22" r="2.8" fill="#F5B83D"></circle>
+  
+  <text class="mono" x="40" y="77">T</text>
+</svg>
